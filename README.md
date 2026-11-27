@@ -1,5 +1,9 @@
 # Property Prediction Model
 
+> **Note:** This is an older learning project and is no longer maintained. The repository is archived (read-only).
+>
+> The trained model (`Real_Estate_Price_Prediction_Project.pickle`) is not committed. Running the notebook to the end recreates it.
+
 *Predict house prices in Bengaluru based on property attributes using machine learning regression techniques and thorough exploratory analysis*.
 
 ---
